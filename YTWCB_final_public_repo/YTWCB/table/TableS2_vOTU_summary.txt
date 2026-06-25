@@ -1,0 +1,13 @@
+Metric	Value
+Circular_vOTUs	514
+High_quality_vOTUs	316
+Caudovirales_fraction_percent	98.26
+Caudovirales_count	5466
+Autographiviridae_percent	23.10
+Autographiviridae_n	15
+Zobellviridae_percent	20.81
+Zobellviridae_n	19
+Kyanoviridae_percent	15.35
+Kyanoviridae_n	12
+Herelleviridae_percent	14.71
+Herelleviridae_n	26

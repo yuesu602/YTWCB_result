@@ -1,0 +1,6 @@
+---
+title: "FIG1 workflow"
+output: html_document
+---
+
+This file documents the workflow and source materials used to assemble FIG1.

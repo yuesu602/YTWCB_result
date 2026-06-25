@@ -1,0 +1,5 @@
+Metric	Value
+Total_MAGs	427
+Bacterial_MAGs	390
+Archaeal_MAGs	37
+Dominant_phyla	Proteobacteria;Thermoproteota;Acidobacteriota;Methylomirabilota;Chloroflexota;Planctomycetota

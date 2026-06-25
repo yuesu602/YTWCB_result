@@ -1,0 +1,23 @@
+Analysis_Level	Category	Metric	Test	P_value	Adjusted_method	Adjusted_P	Effect_or_note
+Layer-level	Beta diversity	Community composition	PERMANOVA	0.001	NA	NA	R2=0.152; stress=0.0771
+Layer-level	Beta diversity	Multivariate dispersion	permutest of betadisper	0.677	NA	NA	No significant dispersion difference
+Layer-level	Alpha diversity	Shannon	Wilcoxon rank-sum	0.002289194	BH-FDR	0.006867582	Significant
+Layer-level	Alpha diversity	Simpson	Wilcoxon rank-sum	0.218772975	BH-FDR	0.218772975	Not significant
+Layer-level	Alpha diversity	Observed richness	Wilcoxon rank-sum	0.168338676	BH-FDR	0.218772975	Not significant
+Layer-level	Microdiversity	Pi	Wilcoxon rank-sum	0.049105344	BH-FDR	0.049105344	Borderline
+Layer-level	Microdiversity	SNV_count	Wilcoxon rank-sum	3.59E-05	BH-FDR	7.19E-05	Significant
+Station-level aggregation	Beta diversity	Community composition	PERMANOVA	0.005	NA	NA	R2=0.151; stress=0.0475
+Station-level aggregation	Beta diversity	Multivariate dispersion	permutest of betadisper	0.938	NA	NA	No significant dispersion difference
+Station-level aggregation	Alpha diversity	Shannon	Wilcoxon rank-sum	0.042960146	BH-FDR	0.128880438	Not significant after correction
+Station-level aggregation	Alpha diversity	Simpson	Wilcoxon rank-sum	0.212911903	BH-FDR	0.319367854	Not significant
+Station-level aggregation	Alpha diversity	Observed richness	Wilcoxon rank-sum	0.436274929	BH-FDR	0.436274929	Not significant
+Station-level aggregation	Microdiversity	Pi	Wilcoxon rank-sum	0.161124949	BH-FDR	0.161124949	Not significant
+Station-level aggregation	Microdiversity	SNV_count	Wilcoxon rank-sum	0.012731364	BH-FDR	0.025462729	Significant
+Surface-only	Beta diversity	Community composition	PERMANOVA	0.005	NA	NA	R2=0.151; stress=0.0188
+Surface-only	Beta diversity	Multivariate dispersion	permutest of betadisper	0.877	NA	NA	No significant dispersion difference
+Surface-only	Alpha diversity	Shannon	Wilcoxon rank-sum	0.019517481	BH-FDR	0.058552444	Not significant after correction
+Surface-only	Alpha diversity	Simpson	Wilcoxon rank-sum	1	BH-FDR	1	Not significant
+Surface-only	Alpha diversity	Observed richness	Wilcoxon rank-sum	0.435770123	BH-FDR	0.653655185	Not significant
+Surface-only	Microdiversity	Pi	Wilcoxon rank-sum	0.275757848	BH-FDR	0.275757848	Not significant
+Surface-only	Microdiversity	SNV_count	Wilcoxon rank-sum	0.012731364	BH-FDR	0.025462729	Significant
+Restricted-permutation	Beta diversity	Community composition	PERMANOVA	1	NA	NA	R2=0.152; limited power under station-restricted permutation
